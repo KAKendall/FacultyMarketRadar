@@ -1,8 +1,183 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-11-16T21:01:45.429Z",
+  "lastCheckedAt": "2026-11-23T22:38:34.048Z",
   "method": "Official institution pages and trusted academic recruiting platforms; manually verified seed with weekly automated link discovery and status checks.",
   "jobs": [
+    {
+      "id": "harvard-medical-school-ee6e8c0013",
+      "title": "Postdoctoral Research Position in Data Science/ML for Assessing Societal Impacts of AI Data Centers",
+      "institution": "Harvard Medical School",
+      "school": "Harvard Medical School",
+      "location": "US Northeast",
+      "region": "United States",
+      "fields": [
+        "Economics",
+        "Information Systems & AI"
+      ],
+      "roleTypes": [
+        "Postdoctoral"
+      ],
+      "track": "Fellowship",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": null,
+      "startDate": null,
+      "status": "open",
+      "url": "https://academicpositions.harvard.edu/postings/17126",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "harvard-medical-school-296ce838cc",
+      "title": "Postdoctoral Fellow, HBS AI Institute - Labor Economics, Organizations, and AI",
+      "institution": "Harvard Medical School",
+      "school": "Harvard Medical School",
+      "location": "US Northeast",
+      "region": "United States",
+      "fields": [
+        "Economics",
+        "Organizational Behavior",
+        "Information Systems & AI"
+      ],
+      "roleTypes": [
+        "Postdoctoral"
+      ],
+      "track": "Fellowship",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": null,
+      "startDate": null,
+      "status": "open",
+      "url": "https://academicpositions.harvard.edu/postings/17113",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "harvard-medical-school-6d43bf428e",
+      "title": "Postdoctoral Fellow in Computational Social Science, Innovation and Cultural Evolution",
+      "institution": "Harvard Medical School",
+      "school": "Harvard Medical School",
+      "location": "US Northeast",
+      "region": "United States",
+      "fields": [
+        "Economics",
+        "Strategy"
+      ],
+      "roleTypes": [
+        "Postdoctoral"
+      ],
+      "track": "Fellowship",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": null,
+      "startDate": null,
+      "status": "open",
+      "url": "https://academicpositions.harvard.edu/postings/17095",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "harvard-medical-school-e51440debc",
+      "title": "Postdoctoral Fellowship in Economics, History and Creativity",
+      "institution": "Harvard Medical School",
+      "school": "Harvard Medical School",
+      "location": "US Northeast",
+      "region": "United States",
+      "fields": [
+        "Economics",
+        "Strategy"
+      ],
+      "roleTypes": [
+        "Postdoctoral"
+      ],
+      "track": "Fellowship",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": null,
+      "startDate": null,
+      "status": "open",
+      "url": "https://academicpositions.harvard.edu/postings/17094",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "university-of-toronto-rotman-073afd0cd9",
+      "title": "Assistant Professor - Indigenous Health and Health Systems",
+      "institution": "University of Toronto Rotman",
+      "school": "University of Toronto Rotman",
+      "location": "Canada",
+      "region": "Canada",
+      "fields": [
+        "Finance",
+        "Organizational Behavior",
+        "Health Policy"
+      ],
+      "roleTypes": [
+        "Assistant Professor"
+      ],
+      "track": "Tenure-track",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": null,
+      "startDate": null,
+      "status": "open",
+      "url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Indigenous-Health-and-Health-Systems-ON/608248117/",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "american-economic-association-joe-52c9a12e15",
+      "title": "Tenure-track Position in Economics",
+      "institution": "American Economic Association JOE",
+      "school": "American Economic Association JOE",
+      "location": "Global",
+      "region": "Global",
+      "fields": [
+        "Economics"
+      ],
+      "roleTypes": [
+        "Open Rank"
+      ],
+      "track": "Tenure-track",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": "2027-01-31",
+      "startDate": null,
+      "status": "open",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478555&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
+    {
+      "id": "american-economic-association-joe-5b40568eb7",
+      "title": "Assistant Professor of Economics",
+      "institution": "American Economic Association JOE",
+      "school": "American Economic Association JOE",
+      "location": "Global",
+      "region": "Global",
+      "fields": [
+        "Economics"
+      ],
+      "roleTypes": [
+        "Assistant Professor"
+      ],
+      "track": "Tenure-track",
+      "postedDate": null,
+      "addedDate": "2026-11-23",
+      "deadline": "2026-12-18",
+      "startDate": null,
+      "status": "open",
+      "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478579&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
+      "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
+      "source": "Official recruiting source",
+      "automated": true
+    },
     {
       "id": "harvard-business-school-b77fab774d",
       "title": "Tenure Track Position in Economics",
@@ -25,7 +200,9 @@
       "url": "https://apply.interfolio.com/197475",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-76fc38b6fd",
@@ -51,7 +228,9 @@
       "url": "https://academicpositions.harvard.edu/postings/17075",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-4f6d2444c4",
@@ -77,7 +256,9 @@
       "url": "https://academicpositions.harvard.edu/postings/17050",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "jobs-ac-uk-eec9db7445",
@@ -108,7 +289,9 @@
       "url": "https://www.jobs.ac.uk/job/DTO932/lecturer-senior-lecturer-in-marketing",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-76a9fd769c",
@@ -136,7 +319,9 @@
       "url": "https://www.jobs.ac.uk/job/DTO998/assistant-professor-in-finance",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-192c4fbd45",
@@ -160,7 +345,9 @@
       "url": "https://www.jobs.ac.uk/job/DTP978/associate-professor-in-supply-chain-management",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-e9bcc8c980",
@@ -188,7 +375,9 @@
       "url": "https://www.jobs.ac.uk/job/DTQ093/assistant-professor-in-accounting-and-finance",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-a0062f0506",
@@ -213,7 +402,9 @@
       "url": "https://www.jobs.ac.uk/job/DTQ092/assistant-professor-in-operations-and-analytics",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-f5d314a8f6",
@@ -243,7 +434,9 @@
       "url": "https://www.jobs.ac.uk/job/DTP706/faculty-position-in-accounting-open-rank",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-c84078131f",
@@ -270,7 +463,9 @@
       "url": "https://www.jobs.ac.uk/job/DTP448/lecturers-in-business-analytics",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-7ab74ac7c4",
@@ -303,7 +498,9 @@
       "url": "https://www.timeshighereducation.com/unijobs/listing/417703/faculty-position-in-information-systems-research-track-full-rank-/?LinkSource=PremiumListing",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "american-economic-association-joe-72356911e0",
@@ -327,7 +524,9 @@
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478577&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "american-economic-association-joe-dbc494b528",
@@ -352,7 +551,9 @@
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478523&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "carnegie-mellon-university-9511ec4435",
@@ -377,7 +578,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -411,7 +612,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -446,7 +647,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -477,7 +678,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -509,7 +710,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -539,7 +740,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -565,7 +766,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -594,7 +795,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -624,8 +825,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-5e41ec0051",
@@ -653,8 +854,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-e9dc8a14fe",
@@ -683,8 +884,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-43dc1015f7",
@@ -713,8 +914,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-81a9ddf02e",
@@ -744,7 +945,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -777,7 +978,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -806,7 +1007,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -835,8 +1036,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-51f77e8bd3",
@@ -865,8 +1066,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-8b0d6bae70",
@@ -894,8 +1095,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-fca7a38b6d",
@@ -924,8 +1125,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-cce83e8650",
@@ -954,8 +1155,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-44ddf2fa84",
@@ -979,12 +1180,12 @@
       "addedDate": "2026-10-26",
       "deadline": null,
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.timeshighereducation.com/unijobs/listing/416738/lecturer-in-supply-chain-management/?LinkSource=PremiumListing",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1011,7 +1212,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1037,7 +1238,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1063,7 +1264,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1089,7 +1290,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1117,7 +1318,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1144,7 +1345,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1174,8 +1375,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-857eaf57eb",
@@ -1204,8 +1405,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-eb15ec1e81",
@@ -1232,8 +1433,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-bf1378506d",
@@ -1260,8 +1461,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-cc524760ef",
@@ -1292,8 +1493,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-240c2d0999",
@@ -1326,8 +1527,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-088a88c8a1",
@@ -1360,8 +1561,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-360c60d09a",
@@ -1394,8 +1595,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-6b51a1cc13",
@@ -1424,8 +1625,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-92e8840d6d",
@@ -1452,8 +1653,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-c84bcfc2f0",
@@ -1481,8 +1682,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-fa8bbba228",
@@ -1513,7 +1714,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1543,7 +1744,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1571,7 +1772,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1597,7 +1798,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1623,7 +1824,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1651,7 +1852,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1679,7 +1880,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1707,8 +1908,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-toronto-rotman-32c714d7b2",
@@ -1735,7 +1936,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1763,7 +1964,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1791,7 +1992,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1820,7 +2021,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1849,7 +2050,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -1876,8 +2077,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-1f2eb32aca",
@@ -1905,8 +2106,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-0ef01b93e2",
@@ -1935,8 +2136,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-7f691b0841",
@@ -1963,8 +2164,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-4f6bc10fe0",
@@ -1994,8 +2195,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-e1daccb2b9",
@@ -2025,8 +2226,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-61235e1da9",
@@ -2056,8 +2257,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "american-economic-association-joe-a05380d047",
@@ -2082,7 +2283,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2108,7 +2309,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2136,7 +2337,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2162,7 +2363,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2186,12 +2387,12 @@
       "addedDate": "2026-10-12",
       "deadline": "2026-11-16",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478095&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2213,12 +2414,12 @@
       "addedDate": "2026-10-12",
       "deadline": "2026-11-16",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478090&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2245,7 +2446,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2273,7 +2474,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2300,7 +2501,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2327,7 +2528,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2350,12 +2551,12 @@
       "addedDate": "2026-10-12",
       "deadline": "2026-11-20",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111478102&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2381,7 +2582,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2407,7 +2608,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2433,7 +2634,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2461,7 +2662,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2490,7 +2691,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2518,8 +2719,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-212f598c78",
@@ -2548,8 +2749,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-98c1be2a66",
@@ -2575,8 +2776,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-2e554c6e51",
@@ -2603,8 +2804,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-94ce9c4b51",
@@ -2631,8 +2832,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-b90d4b7aac",
@@ -2661,8 +2862,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-a442e236d1",
@@ -2689,8 +2890,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-987060c5f3",
@@ -2716,8 +2917,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-f9056c1e84",
@@ -2744,8 +2945,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-5ed808daa7",
@@ -2773,8 +2974,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-029a9a99dd",
@@ -2805,7 +3006,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2835,7 +3036,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2869,7 +3070,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2901,7 +3102,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2928,7 +3129,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2955,7 +3156,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -2983,7 +3184,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3009,7 +3210,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3039,7 +3240,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3066,7 +3267,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3092,7 +3293,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3118,7 +3319,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3144,7 +3345,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3170,7 +3371,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3199,7 +3400,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3230,8 +3431,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-35c909e485",
@@ -3260,8 +3461,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "american-economic-association-joe-fd04460641",
@@ -3291,7 +3492,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3318,8 +3519,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-5f36c3a688",
@@ -3350,8 +3551,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-8c5d7a3ade",
@@ -3380,8 +3581,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-4009178ce1",
@@ -3406,8 +3607,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-9cbf399c0e",
@@ -3435,8 +3636,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-618493857b",
@@ -3466,8 +3667,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-d5515a2cd7",
@@ -3496,8 +3697,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-0bf70367b4",
@@ -3529,8 +3730,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-9ceb8ad50d",
@@ -3559,8 +3760,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-bac151123b",
@@ -3592,7 +3793,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3619,7 +3820,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3645,7 +3846,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3674,7 +3875,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3703,7 +3904,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3730,7 +3931,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3759,7 +3960,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3791,7 +3992,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3820,8 +4021,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-4b192d1285",
@@ -3847,8 +4048,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-1703a893db",
@@ -3875,8 +4076,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-ea683b42ec",
@@ -3904,8 +4105,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-pennsylvania-fb2bd430da",
@@ -3930,7 +4131,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3956,7 +4157,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -3983,7 +4184,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4009,7 +4210,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4035,7 +4236,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4061,7 +4262,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4087,7 +4288,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4113,7 +4314,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4139,7 +4340,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4165,7 +4366,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4191,7 +4392,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4219,7 +4420,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4247,8 +4448,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-f8fdeb1f50",
@@ -4275,8 +4476,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-70d26a87a8",
@@ -4305,8 +4506,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "american-economic-association-joe-1ce2330ff6",
@@ -4331,7 +4532,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4358,7 +4559,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4384,7 +4585,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4415,7 +4616,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4446,7 +4647,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4473,7 +4674,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4499,7 +4700,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4521,12 +4722,12 @@
       "addedDate": "2026-09-01",
       "deadline": "2026-11-16",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477669&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4552,7 +4753,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4574,12 +4775,12 @@
       "addedDate": "2026-09-01",
       "deadline": "2026-11-16",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=2026-02_111477726&q=eNplj0Fqw0AMRe-itQvG0C58gEAhdxDKjOpMomiMNE4xwXfPBDylkJ30vvT19YBj8pJ08kO2G4wPSIoUSrozjLqIdHDl9TdbRGeycG7UuQ5lbe2FpZXJfanLMPTD10c_QAfZ0pSU5PtNCXnRYisaT__MnO4c8VwnS2TzBgNpTJEKowej20n-AhoH1oJZZW1I9qewBmfDUxXqY5WV5ZUaqd6WeYbxs-9gpmn32rZcJ42BX1M,",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4608,7 +4809,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4634,7 +4835,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4660,7 +4861,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4686,7 +4887,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4714,7 +4915,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4740,7 +4941,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4773,7 +4974,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4800,7 +5001,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4829,7 +5030,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4857,7 +5058,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4888,7 +5089,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4916,7 +5117,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4948,7 +5149,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -4980,7 +5181,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5008,7 +5209,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5038,8 +5239,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-8f2491f190",
@@ -5066,8 +5267,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-4b97d12f1a",
@@ -5096,8 +5297,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-0605802e62",
@@ -5124,8 +5325,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-fa6129f145",
@@ -5154,8 +5355,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-1d40f5771d",
@@ -5183,8 +5384,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-6f4100fc7f",
@@ -5213,8 +5414,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-9b112ee80b",
@@ -5241,8 +5442,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-2b7d2fc132",
@@ -5269,8 +5470,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "jobs-ac-uk-13440e1761",
@@ -5297,8 +5498,8 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "times-higher-education-unijobs-35defd266e",
@@ -5329,7 +5530,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5359,7 +5560,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5391,7 +5592,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5422,7 +5623,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5453,7 +5654,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5486,7 +5687,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5521,7 +5722,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5555,7 +5756,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5592,7 +5793,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5619,7 +5820,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5649,7 +5850,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "deadlineDisplay": "Rolling review (began 2026-08-17)",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5679,7 +5880,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "deadlineDisplay": "Rolling review (began 2026-08-18)",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5711,7 +5912,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "deadlineDisplay": "Rolling review (began 2026-08-18)",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5741,7 +5942,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5774,7 +5975,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Priority date was July 15, 2026. Deadline corroborated from indexed copies - the AJO page returned an empty body.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -5804,8 +6005,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "georgia-institute-of-technology-tenure-track-assistant-associate-professor-1677be59",
@@ -5835,7 +6036,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5865,8 +6066,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "maynooth-university-assistant-professor-lecturer-in-management-c2bb5c97",
@@ -5894,8 +6095,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "boise-state-university-assistant-or-associate-professor-human-res-43fd23f3",
@@ -5924,7 +6125,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -5954,8 +6155,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-finance-teaching-and-research-19fe2576",
@@ -5983,8 +6184,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-accounting-teaching-and-resear-b6c5f144",
@@ -6012,8 +6213,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-accounting-teaching-focused-1e533a37",
@@ -6041,8 +6242,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-management-and-ai-teaching-and-a5a5e2f9",
@@ -6070,8 +6271,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-ai-and-business-teaching-and-r-e1bf2a2f",
@@ -6101,8 +6302,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leicester-lecturer-in-technology-and-ai-for-accounti-e5ee7bc8",
@@ -6132,8 +6333,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "wilfrid-laurier-university-assistant-professor-strategic-management-s-3e6f44bc",
@@ -6162,7 +6363,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] THREE lines, not one. Apply by EMAIL to POLPTAC@WLU.CA quoting SM TT 2026-01 - the ad says do NOT use the Apply Now button.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -6191,7 +6392,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6220,7 +6421,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6250,7 +6451,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Two positions, not one. Open until filled past the Sept 1 full-consideration date. Sheet's \"Advanced Assistant\" label is not in the ad.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -6279,7 +6480,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6308,7 +6509,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6337,7 +6538,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6367,7 +6568,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] A SECOND, separate UT Austin search - distinct from the McCombs BGS nonmarket-strategy line (Sept 25) already in this list. Different department.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -6396,7 +6597,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6429,7 +6630,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Two lines: one AI/ML + strategic management, one AI/ML + OB/HR. The peer sheet left the field cell blank.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -6458,7 +6659,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6487,8 +6688,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-virginia-open-rank-leadership-organizational-behavi-4056a5ee",
@@ -6516,7 +6717,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6547,7 +6748,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6577,8 +6778,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-college-london-lecturer-in-management-research-methods-4e66d756",
@@ -6606,8 +6807,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-sheffield-management-school-lecturer-in-strategic-management-4b27fde3",
@@ -6635,8 +6836,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "san-diego-state-university-assistant-professor-of-organizational-beha-04897328",
@@ -6664,7 +6865,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6693,7 +6894,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6722,8 +6923,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-oklahoma-assistant-associate-professor-of-managemen-72861bf3",
@@ -6753,7 +6954,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6782,7 +6983,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6812,7 +7013,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6841,7 +7042,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6870,8 +7071,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "loughborough-university-business-school-lecturer-in-accounting-x2-posts-d30ee506",
@@ -6899,8 +7100,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "icon-college-of-technology-and-management-lecturers-of-business-full-time-04d0158f",
@@ -6929,8 +7130,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "ubc-okanagan-faculty-of-management-assistant-professor-tenure-track-positions-dd404f5f",
@@ -6958,7 +7159,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -6987,7 +7188,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7016,7 +7217,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7045,7 +7246,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7075,8 +7276,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "unidistance-suisse-two-tenure-track-assistant-professorships--64aca0d2",
@@ -7105,7 +7306,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7134,7 +7335,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7163,8 +7364,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "birkbeck-university-of-london-lecturer-in-ai-and-analytics-8a17e68d",
@@ -7193,8 +7394,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "birkbeck-university-of-london-lecturer-in-organisational-behaviour-72733975",
@@ -7222,8 +7423,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "ku-leuven-academic-position-in-operations-management-a8a2a7c6",
@@ -7251,7 +7452,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7280,8 +7481,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-leeds-lecturer-in-digital-transformation-and-ai--2f9d20c2",
@@ -7310,8 +7511,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "warwick-business-school-assistant-professor-research-teaching-1056-475b6c8d",
@@ -7339,8 +7540,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "carnegie-mellon-university-tenure-track-faculty-position-in-organizat-8438f815",
@@ -7368,7 +7569,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7399,7 +7600,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Not a hard deadline - posting runs to Nov 3, 2026. Salary band $83,200-$357,300. Companion HR line is Assistant/Associate only.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -7429,7 +7630,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Partial] Search is real (Leven School, Aug 2027 start) but the deadline remains crowdsourced only; the USG applications portal is JS-only.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -7458,7 +7659,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7488,7 +7689,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7517,7 +7718,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7546,7 +7747,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7575,7 +7776,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7605,7 +7806,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7635,8 +7836,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-michigan-assistant-professor-of-management-organiza-97eb50ca",
@@ -7664,7 +7865,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7695,8 +7896,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "bath-spa-university-lecturer-in-business-37363ac8",
@@ -7725,8 +7926,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-southampton-malaysia-assistant-professor-in-entrepreneurship-5268f03e",
@@ -7754,8 +7955,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "sheffield-hallam-university-lecturer-in-real-estate-3d9723c8",
@@ -7784,8 +7985,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-auckland-business-school-lecturer-senior-lecturer-in-management-acc-fbd6c9e5",
@@ -7814,8 +8015,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-auckland-business-school-lecturer-senior-lecturer-in-financial-acco-60f03f37",
@@ -7845,8 +8046,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-aberdeen-business-school-lecturer-in-finance-teaching-research-82d46b46",
@@ -7874,8 +8075,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "stockholm-school-of-economics-tenure-track-faculty-position-in-hrm-leade-6572b9fb",
@@ -7903,8 +8104,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "santa-clara-university-tenure-track-assistant-professor-in-strate-9befd7f9",
@@ -7934,7 +8135,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] The Aug 1 full-consideration date has passed but applications close Oct 13. A sibling OB/Leadership search is also open. SCU's own openings page is a cycle behind.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -7964,7 +8165,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -7993,7 +8194,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8023,7 +8224,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Hard receipt deadline incl. reference letters, 11:59pm ET. Up to two lines. Beware a CLOSED UTSC posting at a nearly identical URL.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8052,7 +8253,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8082,7 +8283,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] The peer sheet mislabels this as a teaching post - it IS tenure-track. Aug 2027 start, six courses/year, $90-110K.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8112,7 +8313,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8142,7 +8343,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Three positions, Assistant-rank priority, July 1 2027 start. Careers portal is JS-only; deadline from the ad text.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8173,8 +8374,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "indiana-university-assistant-professor-in-finance-675d7ed9",
@@ -8195,14 +8396,14 @@
       "deadline": "2026-11-20",
       "deadlineLabel": "Deadline",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://indiana.peopleadmin.com/postings/33959",
       "summary": "Assistant Professor opening in Finance. Verified against the live posting on Aug 25, 2026.",
       "source": "Indiana University (direct)",
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8233,7 +8434,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8264,8 +8465,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "vinuniversity-assistant-associate-full-professor-in-busi-d88c7e6d",
@@ -8296,8 +8497,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "the-hong-kong-polytechnic-university-assistant-professor-in-marketing-consumer--2eef486c",
@@ -8325,7 +8526,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8355,7 +8556,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8385,7 +8586,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8417,8 +8618,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "belmont-university-assistant-associate-professor-of-marketing-83428d2b",
@@ -8447,7 +8648,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8477,7 +8678,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "No deep link - search this employer on the AAA facet page; Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8507,8 +8708,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Same employer also posts on AOM - check for overlap",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": false
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "duke-university-tenure-track-faculty-position-in-decision--ace61210",
@@ -8536,7 +8737,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8565,7 +8766,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8596,7 +8797,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8627,7 +8828,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8656,7 +8857,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8686,7 +8887,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8716,8 +8917,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "lingnan-university-chair-professor-professor-associate-profes-cb83ec86",
@@ -8747,7 +8948,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8777,8 +8978,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "shenzhen-technology-university-business-school-faculty-position-in-finance-and-accounting-9b9228eb",
@@ -8807,8 +9008,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "tennessee-technological-university-assistant-associate-professor-of-accountin-06151949",
@@ -8837,7 +9038,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -8866,7 +9067,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8895,7 +9096,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8925,8 +9126,8 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "Teaching-focused institution",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "universidad-de-los-andes-assistant-associate-professor-marketing-eed4af26",
@@ -8955,7 +9156,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -8985,7 +9186,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Research area is open.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9016,7 +9217,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] No tenure system - one-year renewable contract, 40 hrs/week, three-month probation. Apply by email. Poor fit for a research-track candidate.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9046,8 +9247,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-macau-associate-assistant-professor-in-business--4667e9db",
@@ -9077,8 +9278,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-macau-associate-assistant-professor-in-managemen-158fc18f",
@@ -9107,8 +9308,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-macau-associate-assistant-professor-in-finance-e2442162",
@@ -9137,8 +9338,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-macau-associate-assistant-professor-in-marketing-1baa87df",
@@ -9167,8 +9368,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "university-of-montevallo-assistant-professor-of-strategic-managemen-202f6012",
@@ -9197,7 +9398,7 @@
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
       "sourceNote": "[Confirmed] Teaching-intensive tenure-track at a regional institution.",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9227,7 +9428,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9256,8 +9457,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "xi-an-jiaotong-liverpool-university-faculty-position-in-supply-chain-managemen-5a7a371f",
@@ -9285,8 +9486,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "xi-an-jiaotong-liverpool-university-faculty-position-in-digital-finance-full-r-434f4395",
@@ -9315,8 +9516,8 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "emlyon-business-school-full-time-faculty-position-sept-2027-start-c94674e3",
@@ -9348,7 +9549,7 @@
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9377,7 +9578,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9406,7 +9607,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9435,7 +9636,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9464,7 +9665,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9493,7 +9694,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9522,7 +9723,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9551,7 +9752,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9580,7 +9781,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -9609,7 +9810,7 @@
       "sourceDocument": "Job Postings 8.14.26.docx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9635,7 +9836,7 @@
       "url": "https://academicpositions.harvard.edu/postings/16399",
       "summary": "A two-year fellowship supporting independent research on equitable and efficient U.S. health care systems in low-income settings.",
       "source": "Harvard Academic Positions",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9661,7 +9862,7 @@
       "url": "https://apply.interfolio.com/190874",
       "summary": "HBS is accepting applications for a full-time tenure-track position in Accounting and Management starting in 2027.",
       "source": "Official HBS faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9688,7 +9889,7 @@
       "url": "https://apply.interfolio.com/189921",
       "summary": "The Entrepreneurial Management unit seeks candidates on the economics and finance side of entrepreneurship.",
       "source": "Official HBS faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9715,7 +9916,7 @@
       "url": "https://apply.interfolio.com/189924",
       "summary": "A 2027 tenure-track entrepreneurship search focused on management, organizations, and strategy.",
       "source": "Official HBS faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9741,7 +9942,7 @@
       "url": "https://apply.interfolio.com/188373",
       "summary": "HBS is recruiting for a 2027 tenure-track position on the management side of Strategy.",
       "source": "Official HBS faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9767,7 +9968,7 @@
       "url": "https://apply.interfolio.com/189920",
       "summary": "A full-time tenure-track Organizational Behavior position with case-method teaching and graduate education responsibilities.",
       "source": "Official HBS faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9796,7 +9997,7 @@
       "source": "Official Stanford GSB faculty positions page",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9824,7 +10025,7 @@
       "source": "Academy of Management Career Center",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9849,8 +10050,8 @@
       "url": "https://www.jobs.ac.uk/job/DSJ995/assistant-professor-organisational-behaviour-subject-area",
       "summary": "An assistant professor search in the Organisational Behaviour subject area for the 2027 cycle.",
       "source": "jobs.ac.uk",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": true
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": false
     },
     {
       "id": "ie-obhr-2027-188430",
@@ -9875,7 +10076,7 @@
       "url": "https://apply.interfolio.com/188430",
       "summary": "A 2027 tenure-track search in Human Resources and Organizational Behavior.",
       "source": "Interfolio / AOM announcement",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9900,7 +10101,7 @@
       "url": "https://www.ie.edu/business-school/jobs/",
       "summary": "Multiple tenure-track assistant professor positions in Strategy beginning September 2027.",
       "source": "Official IE Business School jobs page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9925,7 +10126,7 @@
       "url": "https://www.eaa-online.org/arc/jobs/two-tenure-track-assistant-professorships/",
       "summary": "Up to two tenure-track assistant professorships open to candidates across all areas of accounting.",
       "source": "European Accounting Association",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9950,7 +10151,7 @@
       "url": "https://www.fuqua.duke.edu/faculty-recruiting",
       "summary": "Fuqua has signaled that a 2027 Accounting opening is possible; a finalized field-specific posting is not yet available.",
       "source": "Official Fuqua faculty recruiting page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -9976,7 +10177,7 @@
       "url": "https://careers.umich.edu/job_detail/281133/presidential-postdoctoral-fellowshipassistant-professor",
       "summary": "A fellowship with a possible transition to a tenure-track appointment; health practice and policy is one of the priority areas.",
       "source": "Official university careers page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -10001,7 +10202,7 @@
       "url": "https://careers.umich.edu/job_detail/281080/assistant-professor-gender-sexuality-and-health-equity",
       "summary": "An interdisciplinary M-PACT search welcoming work on health policy and the social and structural conditions shaping health inequities.",
       "source": "Official university careers page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -10029,8 +10230,8 @@
       "url": "https://facultypositions.stanford.edu/jobs/assistant-associate-or-full-professor-of-health-policy-health-economist-stanford-university-california-united-states",
       "summary": "Open-rank search for a health economist spanning financing, delivery, labor markets, technology, disparities, and global health economics.",
       "source": "Official faculty positions page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
-      "sourceReachable": false
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
+      "sourceReachable": true
     },
     {
       "id": "berkeley-haas-accounting-jpf05423",
@@ -10056,7 +10257,7 @@
       "source": "UC Berkeley AP Recruit",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     },
     {
@@ -10084,7 +10285,7 @@
       "source": "UC Berkeley AP Recruit",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": false
     },
     {
@@ -10109,7 +10310,7 @@
       "url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Accounting-ON/604148917/",
       "summary": "Rotman expects to make up to two tenure-stream appointments in accounting.",
       "source": "Official University of Toronto careers page",
-      "lastVerifiedAt": "2026-11-16T21:01:45.429Z",
+      "lastVerifiedAt": "2026-11-23T22:38:34.048Z",
       "sourceReachable": true
     }
   ],
