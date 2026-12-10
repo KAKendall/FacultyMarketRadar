@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-10T17:00:40.424Z",
+  "lastCheckedAt": "2026-12-10T17:45:57.709Z",
   "method": "Official institution pages and trusted academic recruiting platforms; manually verified seed with weekly automated link discovery and status checks.",
   "jobs": [
     {
@@ -6650,15 +6650,16 @@
       "track": "Tenure-track",
       "postedDate": null,
       "addedDate": "2026-08-28",
-      "deadline": null,
+      "deadline": "2026-11-30",
       "startDate": null,
-      "status": "open",
+      "status": "closed",
       "url": "https://jobs.hku.hk/en/job/537058/tenuretrack-professorassociate-professorassistant-professor-in-economics-several-posts",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:00:40.424Z",
-      "sourceReachable": false
+      "lastVerifiedAt": "2026-12-10T17:45:57.709Z",
+      "sourceReachable": false,
+      "deadlineLabel": "Deadline"
     },
     {
       "id": "henderson-state-university-assistant-professor-of-operations-manageme-86c94f7d",
