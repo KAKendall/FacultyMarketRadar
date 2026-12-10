@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-10T16:15:28.992Z",
+  "lastCheckedAt": "2026-12-10T16:27:54.057Z",
   "method": "Official institution pages and trusted academic recruiting platforms; manually verified seed with weekly automated link discovery and status checks.",
   "jobs": [
     {
@@ -9050,17 +9050,17 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-08-25",
-      "deadline": "2026-10-31",
-      "deadlineLabel": "Deadline",
+      "deadline": null,
+      "deadlineLabel": "Review status",
       "startDate": null,
-      "status": "closed",
+      "status": "open",
       "url": "https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings",
-      "summary": "Assistant Professor opening in Operations & Analytics. Verified against the live posting on Aug 25, 2026.",
+      "summary": "Current MIT Sloan faculty opening. Confirm the application link and search status on the official faculty openings page.",
       "source": "INFORMS",
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-12-10T16:15:28.992Z",
+      "lastVerifiedAt": "2026-12-10T16:27:54.057Z",
       "sourceReachable": true
     },
     {
