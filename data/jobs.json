@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-08T00:30:51.421Z",
+  "lastCheckedAt": "2026-12-10T00:00:00Z",
   "method": "Official institution pages and trusted academic recruiting platforms; manually verified seed with weekly automated link discovery and status checks.",
   "jobs": [
     {
@@ -26,7 +26,9 @@
       "url": "https://academicpositions.harvard.edu/postings/17168",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "No deadline listed",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "university-of-toronto-rotman-0959c13b44",
@@ -50,13 +52,15 @@
       "track": "Tenure-track",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-18",
       "startDate": null,
       "status": "open",
       "url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-and-F_-Norman-Hughes-Professorship-in-Health-Systems-Innovation-ON/608690117/",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-d45096f621",
@@ -76,13 +80,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-05",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTU778/lecturer-below-the-bar-in-accounting-and-finance-x-2",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-006dff68c1",
@@ -104,13 +110,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-31",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTV837/lecturer-in-design-creativity-and-entrepreneurship",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-62dfcfc69a",
@@ -130,13 +138,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2026-12-11",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTV475/lecturers-in-finance-teaching-and-research",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-a9091529eb",
@@ -159,13 +169,15 @@
       "track": "Tenure-track",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-31",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTV720/assistant-professor-tenure-track-in-accounting-and-control",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-a6d5c0a8a1",
@@ -186,13 +198,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-11",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTV758/associate-professor-in-accounting",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "jobs-ac-uk-c7f7d5aded",
@@ -213,13 +227,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-02-14",
       "startDate": null,
       "status": "open",
       "url": "https://www.jobs.ac.uk/job/DTV208/lecturer-management-marketing-and-tourism",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "times-higher-education-unijobs-bbb701899e",
@@ -242,13 +258,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-05",
       "startDate": null,
       "status": "open",
       "url": "https://www.timeshighereducation.com/unijobs/listing/418401/professor-associate-professor-in-business-analytics/?LinkSource=PremiumListing",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "times-higher-education-unijobs-9541d2a140",
@@ -271,13 +289,15 @@
       "track": "Faculty",
       "postedDate": null,
       "addedDate": "2026-12-08",
-      "deadline": null,
+      "deadline": "2027-01-07",
       "startDate": null,
       "status": "open",
       "url": "https://www.timeshighereducation.com/unijobs/listing/418353/lecturer-senior-lecturer-education-focused-in-organisational-behaviour-leadership/?LinkSource=PremiumListing",
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
-      "automated": true
+      "automated": true,
+      "deadlineLabel": "Deadline",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z"
     },
     {
       "id": "times-higher-education-unijobs-cd93ef3c4c",
@@ -8626,13 +8646,13 @@
       "deadlineLabel": "Deadline",
       "startDate": null,
       "status": "closed",
-      "url": "https://careercenter.informs.org/job/assistant-professor-massachusetts-institute-of-technology-sloan-school-of-management-operations-management-cambridge-massachusetts-5461",
+      "url": "https://mitsloan.mit.edu/work-mit-sloan/mit-sloan-faculty-openings",
       "summary": "Assistant Professor opening in Operations & Analytics. Verified against the live posting on Aug 25, 2026.",
       "source": "INFORMS",
       "sourceDocument": "business_school_faculty_jobs_2026-27.xlsx",
       "verifiedDate": "2026-08-25",
       "verificationStatus": "verified-active",
-      "lastVerifiedAt": "2026-12-08T00:30:51.421Z",
+      "lastVerifiedAt": "2026-12-10T00:00:00Z",
       "sourceReachable": false
     },
     {
