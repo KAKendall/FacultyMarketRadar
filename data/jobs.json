@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-10T17:52:03.743Z",
+  "lastCheckedAt": "2026-12-10T18:00:00Z",
   "method": "Official institution pages and trusted academic recruiting platforms; manually verified seed with weekly automated link discovery and status checks.",
   "jobs": [
     {
       "id": "harvard-medical-school-a50835ccd9",
       "title": "Postdoctoral Fellow in Artificial Intelligence for Society",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard John A. Paulson School of Engineering and Applied Sciences",
+      "school": "Harvard John A. Paulson School of Engineering and Applied Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -26,14 +26,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-40e921022a",
       "title": "Pre-Doctoral Fellowship in Economic History and Quantitative Methods",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Faculty of Arts and Sciences",
+      "school": "Faculty of Arts and Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -52,14 +52,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-98b6f7b4bb",
       "title": "Pre-Doctoral Fellow in Urban and Housing Economics",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Faculty of Arts and Sciences",
+      "school": "Faculty of Arts and Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -78,7 +78,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -698,8 +698,8 @@
     {
       "id": "harvard-medical-school-0be2ffc8f4",
       "title": "Postdoctoral Research Position in Data Science/ML for Assessing Societal Impacts of AI Data Centers",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "school": "Harvard T.H. Chan School of Public Health",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -720,7 +720,7 @@
       "source": "Official recruiting source",
       "automated": true,
       "deadlineLabel": "No deadline listed",
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -1093,8 +1093,8 @@
     {
       "id": "harvard-medical-school-ee6e8c0013",
       "title": "Postdoctoral Research Position in Data Science/ML for Assessing Societal Impacts of AI Data Centers",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "school": "Harvard T.H. Chan School of Public Health",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1114,14 +1114,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-296ce838cc",
       "title": "Postdoctoral Fellow, HBS AI Institute - Labor Economics, Organizations, and AI",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard Business School",
+      "school": "Harvard Business School",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1142,14 +1142,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-6d43bf428e",
       "title": "Postdoctoral Fellow in Computational Social Science, Innovation and Cultural Evolution",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Faculty of Arts and Sciences",
+      "school": "Faculty of Arts and Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1169,14 +1169,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-e51440debc",
       "title": "Postdoctoral Fellowship in Economics, History and Creativity",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Faculty of Arts and Sciences",
+      "school": "Faculty of Arts and Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1196,7 +1196,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -1308,8 +1308,8 @@
     {
       "id": "harvard-medical-school-76fc38b6fd",
       "title": "Postdoctoral Fellow, HBS AI Institute - LISH/Data Science & AI Operations Lab",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard Business School",
+      "school": "Harvard Business School",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1330,14 +1330,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-4f6d2444c4",
       "title": "Postdoctoral Fellow, HBS AI Institute - Laboratory for Innovation Science",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard Business School",
+      "school": "Harvard Business School",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1358,7 +1358,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -1873,8 +1873,8 @@
     {
       "id": "harvard-medical-school-cd0caa4113",
       "title": "Assistant/Associate Professor of Biostatistics and Data Science",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "school": "Harvard T.H. Chan School of Public Health",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -1896,7 +1896,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -2397,8 +2397,8 @@
     {
       "id": "harvard-medical-school-d0c9226f52",
       "title": "Postdoctoral Fellow, HBS AI Institute - Laboratory for Innovation Science",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard Business School",
+      "school": "Harvard Business School",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -2419,14 +2419,14 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
       "id": "harvard-medical-school-2f1ff5ef8b",
       "title": "Salata Institute Predoctoral Research Fellowship in Environmental Economics",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard University",
+      "school": "Harvard University",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -2446,7 +2446,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -2953,7 +2953,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -3715,8 +3715,8 @@
     {
       "id": "harvard-medical-school-b236c61952",
       "title": "Pre-Doctoral Fellowship in Behavioral-Economic Theory",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Faculty of Arts and Sciences",
+      "school": "Faculty of Arts and Sciences",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -3735,7 +3735,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
@@ -5038,8 +5038,8 @@
     {
       "id": "harvard-medical-school-4c148fb013",
       "title": "Assistant/Associate Professor of Biostatistics and Data Science",
-      "institution": "Harvard Medical School",
-      "school": "Harvard Medical School",
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "school": "Harvard T.H. Chan School of Public Health",
       "location": "US Northeast",
       "region": "United States",
       "fields": [
@@ -5061,7 +5061,7 @@
       "summary": "Newly discovered by the weekly source scan. Confirm full details on the official posting.",
       "source": "Official recruiting source",
       "automated": true,
-      "lastVerifiedAt": "2026-12-10T17:52:03.743Z",
+      "lastVerifiedAt": "2026-12-10T18:00:00Z",
       "sourceReachable": true
     },
     {
