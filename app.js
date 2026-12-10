@@ -79,7 +79,7 @@ function filteredJobs() {
   const region = $('#regionFilter').value;
   return state.jobs.filter(job => {
     if (!['open','watchlist'].includes(job.status)) return false;
-    const haystack = [job.title, job.institution, job.school, job.location, job.summary, ...job.fields].join(' ').toLowerCase();
+    const haystack = [job.title, job.institution, job.school, job.location, job.summary, job.source, job.url, ...job.fields].join(' ').toLowerCase();
     return (!query || haystack.includes(query)) &&
       (field === 'all' || job.fields.includes(field)) &&
       (type === 'all' || job.roleTypes.includes(type)) &&
