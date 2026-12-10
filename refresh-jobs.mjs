@@ -85,6 +85,18 @@ function anchorCandidates(html, baseUrl) {
   return [...new Map(found.map(item => [item.url, item])).values()].slice(0, 20);
 }
 
+function organizationName(item, fallback = '') {
+  const organization = item?.hiringOrganization;
+  const name = typeof organization === 'string' ? organization : organization?.name;
+  const normalized = clean(name || '');
+  return normalized && normalized.toLowerCase() !== fallback.toLowerCase() ? normalized : fallback;
+}
+
+function employerFromPage(html, fallback) {
+  const employers = jsonLdJobs(html).map(item => organizationName(item, '')).filter(Boolean);
+  return employers.find(name => name.toLowerCase() !== fallback.toLowerCase()) || fallback;
+}
+
 function jobFromJsonLd(item, source, pageUrl) {
   const title = clean(item.title || item.name || '');
   const description = clean(item.description || '');
@@ -94,9 +106,10 @@ function jobFromJsonLd(item, source, pageUrl) {
   const location = item.jobLocation?.address || item.jobLocation?.[0]?.address || {};
   const locality = typeof location === 'string' ? location : [location.addressLocality, location.addressRegion].filter(Boolean).join(', ');
   const url = item.url || pageUrl;
+  const institution = organizationName(item, source.institution);
   return {
-    id: idFor(source.institution, title, url), title, institution: source.institution,
-    school: source.institution, location: locality || source.region, region: mapRegion(source.region), fields,
+    id: idFor(source.institution, title, url), title, institution,
+    school: institution, location: locality || source.region, region: mapRegion(source.region), fields,
     roleTypes: inferRoles(combined), track: /tenure/i.test(combined) ? 'Tenure-track' : /post[- ]?doc|fellow/i.test(combined) ? 'Fellowship' : 'Faculty',
     postedDate: parseDate(item.datePosted), addedDate: today, deadline: parseDate(item.validThrough), startDate: null,
     status: 'open', url, summary: description.slice(0, 230) || 'See the official posting for full position details.',
@@ -118,9 +131,10 @@ async function enrichCandidate(candidate, source) {
   const fields = inferFields(`${candidate.title} ${text.slice(0, 12000)}`);
   if (!fields.length || !ROLE_RULE.test(`${candidate.title} ${text.slice(0, 12000)}`)) return null;
   const deadlineMatch = text.match(DEADLINE_RULE);
+  const institution = source.institution.toLowerCase() === 'jobs.ac.uk' ? employerFromPage(page.text, source.institution) : source.institution;
   return {
-    id: idFor(source.institution, candidate.title, page.url), title: candidate.title, institution: source.institution,
-    school: source.institution, location: source.region, region: mapRegion(source.region), fields,
+    id: idFor(source.institution, candidate.title, page.url), title: candidate.title, institution,
+    school: institution, location: source.region, region: mapRegion(source.region), fields,
     roleTypes: inferRoles(`${candidate.title} ${text.slice(0, 8000)}`), track: /tenure/i.test(text.slice(0, 12000)) ? 'Tenure-track' : /post[- ]?doc|fellow/i.test(candidate.title) ? 'Fellowship' : 'Faculty',
     postedDate: null, addedDate: today, deadline: parseDate(deadlineMatch?.[1]), startDate: null, status: 'open',
     url: page.url, summary: 'Newly discovered by the weekly source scan. Confirm full details on the official posting.',
@@ -157,7 +171,16 @@ async function main() {
     const deadlinePassed = job.deadline && job.deadline < today;
     const check = await fetchText(job.url);
     const explicitlyClosed = check.ok && CLOSED_RULE.test(clean(check.text).slice(0, 80000));
-    checkedJobs.push({ ...job, status: (deadlinePassed || explicitlyClosed) && job.status !== 'watchlist' ? 'closed' : job.status, lastVerifiedAt: now.toISOString(), sourceReachable: check.ok });
+    const employer = check.ok && (job.institution || '').toLowerCase() === 'jobs.ac.uk'
+      ? employerFromPage(check.text, job.institution)
+      : job.institution;
+    checkedJobs.push({
+      ...job,
+      ...(employer && employer.toLowerCase() !== 'jobs.ac.uk' ? { institution: employer, school: employer } : {}),
+      status: (deadlinePassed || explicitlyClosed) && job.status !== 'watchlist' ? 'closed' : job.status,
+      lastVerifiedAt: now.toISOString(),
+      sourceReachable: check.ok
+    });
   }
 
   const merged = [...checkedJobs, ...dedupe(discoveries)].sort((a, b) => (b.postedDate || b.addedDate || '').localeCompare(a.postedDate || a.addedDate || ''));
